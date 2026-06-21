@@ -1,0 +1,50 @@
+#flex-container {
+  width: 100%;
+  height: 100vh;
+  border: solid;
+/*first proprty you always add*/
+/*vonverts my container to a flex container*/
+  display: flex;
+
+  /*flex direction*/
+  flex-direction: row;
+/*align items across the main axis*/
+  justify-content: center;
+/*align items across the cross axis*/
+  align-items: flex-start;
+
+  /*to allow items to wrap to the next line*/
+  flex-wrap: wrap;
+
+  gap: 40px;
+}
+
+.flex-item {
+  height: 50px;
+  width: 50px;
+  text-align: center;
+}
+
+#item-1 {
+  background-color: red;
+}
+
+#item-2 {
+  background-color: blue;
+}
+
+#item-3 {
+  background-color: purple;
+}
+
+#item-4 {
+  background-color: green;
+}
+
+#item-5 {
+  background-color: yellow;
+}
+
+#item-6 {
+  background-color: aqua;
+}
